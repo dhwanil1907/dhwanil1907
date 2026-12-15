@@ -4,7 +4,7 @@
 
 [Portfolio](https://dhwanil-portfolio.vercel.app/) · [LinkedIn](https://linkedin.com/in/dhwanil-ranpura) · [Email](mailto:dranpura1907@gmail.com) · [Resume](https://dhwanil-portfolio.vercel.app/master_resume.pdf)
 
-**Open to:** Summer 2027 data science and ML internships, especially fintech and applied ML. San Jose, CA, or remote.
+**Open to:** Summer 2027 data science, analytics and ML internships, especially fintech and applied ML. San Jose, CA, or remote.
 
 ---
 
@@ -43,7 +43,7 @@ ASA DataFest 2025: **Best Overall Winner**.
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/dhwanil1907/financial-data-warehouse-pipeline">Financial Data Warehouse Pipeline</a></h3>
-      Lending Club ETL and analytics in a DuckDB star schema.<br/><br/>
+      Lending Club ETL and analytics in a DuckDB star schema. <a href="https://financial-data-warehouse-pipeline.streamlit.app/">Live demo</a>.<br/><br/>
       <b>2.26M loans · default rate on resolved loans rises from 6% (grade A) to 50% (grade G), about 8× · 41 tests</b><br/><br/>
       <sub>Python · SQL · DuckDB · LightGBM · Streamlit · Plotly</sub>
     </td>
@@ -56,7 +56,7 @@ ASA DataFest 2025: **Best Overall Winner**.
   </tr>
 </table>
 
-More on the [portfolio](https://dhwanil-portfolio.vercel.app/), including a RAG system over SEC filings and hackathon wins (SafeRoute, 3rd of 91 teams).
+More on the [portfolio](https://dhwanil-portfolio.vercel.app/), including a RAG system over SEC filings and SafeRoute (3rd of 91 teams, SJHacks 2025).
 
 ---
 
