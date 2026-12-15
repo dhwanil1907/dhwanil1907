@@ -1,8 +1,6 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Dhwanil Ranpura: I find what the numbers are hiding" width="100%" />
-</p>
+# Dhwanil Ranpura
 
-B.S. Data Science at San Jose State (Dec 2027), building financial models, ML pipelines, and visualizations. President of Spartan Analytics.
+**I find what the numbers are hiding.** B.S. Data Science at San Jose State (Dec 2027), building financial models, ML pipelines, and visualizations. President of Spartan Analytics.
 
 [Portfolio](https://dhwanil-portfolio.vercel.app/) · [LinkedIn](https://linkedin.com/in/dhwanil-ranpura) · [Email](mailto:dranpura1907@gmail.com) · [Resume](https://dhwanil-portfolio.vercel.app/master_resume.pdf)
 
