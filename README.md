@@ -1,26 +1,43 @@
-# Dhwanil Ranpura
+<p align="center">
+  <img src="assets/banner.svg" alt="Dhwanil Ranpura: I find what the numbers are hiding" width="100%" />
+</p>
 
-**I find what the numbers are hiding.** Data Science at San Jose State (B.S., Dec 2027), building financial models, ML pipelines, and visualizations.
+B.S. Data Science at San Jose State (Dec 2027), building financial models, ML pipelines, and visualizations. President of Spartan Analytics.
 
 [Portfolio](https://dhwanil-portfolio.vercel.app/) · [LinkedIn](https://linkedin.com/in/dhwanil-ranpura) · [Email](mailto:dranpura1907@gmail.com) · [Resume](https://dhwanil-portfolio.vercel.app/master_resume.pdf)
 
-**Open to:** data science / ML internships, especially fintech and applied ML. San Jose, CA, or remote.
+**Open to:** Summer 2027 data science and ML internships, especially fintech and applied ML. San Jose, CA, or remote.
 
 ---
 
-## Featured Projects
+## Impact
+
+<table>
+  <tr>
+    <td align="center" width="25%"><h3>8% MAPE</h3><sub>Commercial lease rent forecasts</sub></td>
+    <td align="center" width="25%"><h3>0.758</h3><sub>ROC-AUC on a held-out test set</sub></td>
+    <td align="center" width="25%"><h3>2.26M</h3><sub>Loans in a DuckDB star schema</sub></td>
+    <td align="center" width="25%"><h3>3rd of 91</h3><sub>SJHacks 2025 teams</sub></td>
+  </tr>
+</table>
+
+ASA DataFest 2025: **Best Overall Winner**.
+
+---
+
+## Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/dhwanil1907/credit-risk-scorer">Home Credit Risk Scorer</a></h3>
-      XGBoost + SHAP with rules-based policy guardrails.<br/><br/>
-      <b>0.758 ROC-AUC on 307K applications</b><br/><br/>
+      XGBoost + SHAP with rules-based policy guardrails. Trained on 307K applications, scored on a held-out test set.<br/><br/>
+      <b>0.758 ROC-AUC</b><br/><br/>
       <sub>Python · XGBoost · SHAP · FastAPI · Streamlit</sub>
     </td>
     <td width="50%" valign="top">
       <h3>Commercial Lease Market Forecasting</h3>
-      Predicting rent trends with ARIMA and regression.<br/><br/>
+      ARIMA and regression on 194K+ commercial lease records.<br/><br/>
       <b>8% MAPE · ASA DataFest 2025 Best Overall Winner</b><br/><br/>
       <sub>Python · R · ARIMA · Regression</sub>
     </td>
@@ -28,20 +45,20 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/dhwanil1907/financial-data-warehouse-pipeline">Financial Data Warehouse Pipeline</a></h3>
-      Lending Club ETL and analytics.<br/><br/>
-      <b>2.26M loans · G-grade defaults 11× A-grade · 28 tests passing</b><br/><br/>
-      <sub>Python · DuckDB · PySpark · Streamlit · Plotly</sub>
+      Lending Club ETL and analytics in a DuckDB star schema.<br/><br/>
+      <b>2.26M loans · default rate rises from 6% (grade A) to 50% (grade G), about 8× · 41 tests</b><br/><br/>
+      <sub>Python · SQL · DuckDB · LightGBM · Streamlit · Plotly</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/dhwanil1907/kpi-anomaly-detector">KPI Anomaly Detector</a></h3>
-      Unsupervised 5-detector ensemble with SHAP explanations.<br/><br/>
-      <b>60% Precision@5 against 15 real market events</b><br/><br/>
+      Unsupervised five-detector ensemble on AAPL data, with SHAP explanations.<br/><br/>
+      <b>60% Precision@5 on 15 hand-labeled market events</b> (the top hits are all COVID-era days)<br/><br/>
       <sub>Python · scikit-learn · SHAP · statsmodels · Streamlit</sub>
     </td>
   </tr>
 </table>
 
-More on the [portfolio](https://dhwanil-portfolio.vercel.app/), including SBA loan default prediction (0.97 ROC-AUC), a RAG system over SEC filings, and hackathon wins (SafeRoute, 3rd of 91 teams).
+More on the [portfolio](https://dhwanil-portfolio.vercel.app/), including a RAG system over SEC filings and hackathon wins (SafeRoute, 3rd of 91 teams).
 
 ---
 
@@ -49,26 +66,10 @@ More on the [portfolio](https://dhwanil-portfolio.vercel.app/), including SBA lo
 
 | | |
 |---|---|
-| **Languages** | <img src="https://skillicons.dev/icons?i=py,r,js,ts,java,swift,html,css&theme=dark" alt="Python, R, JavaScript, TypeScript, Java, Swift, HTML, CSS" /> |
-| **ML / Data** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,pandas,numpy,scipy&theme=dark" alt="PyTorch, TensorFlow, scikit-learn, pandas, NumPy, SciPy" /> |
-| **Data Eng** | <img src="https://skillicons.dev/icons?i=spark,snowflake,postgres,mysql,sqlite&theme=dark" alt="Spark, Snowflake, Postgres, MySQL, SQLite" /> |
-| **Web / API** | <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,nodejs,fastapi,flask&theme=dark" alt="React, Next.js, Vite, Tailwind, Node.js, FastAPI, Flask" /> |
-| **Cloud / Tools** | <img src="https://skillicons.dev/icons?i=aws,gcp,firebase,supabase,vercel,git,github,notion&theme=dark" alt="AWS, GCP, Firebase, Supabase, Vercel, Git, GitHub, Notion" /> |
-
-Also: Power BI, MLflow, Jira, LaTeX.
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=dhwanil1907&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=a78bfa&icon_color=a78bfa&hide_rank=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=dhwanil1907&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=a78bfa&hide=jupyter%20notebook&langs_count=6" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=dhwanil1907&theme=tokyonight&hide_border=true&background=0f172a&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa" alt="Contribution streak" />
-</p>
+| **Languages** | Python · SQL · R · JavaScript · TypeScript |
+| **ML** | XGBoost · LightGBM · scikit-learn · TensorFlow · SHAP |
+| **Data** | pandas · NumPy · DuckDB · PostgreSQL · MySQL · SQLite |
+| **Apps and BI** | FastAPI · Streamlit · Plotly · Power BI |
 
 ---
 
